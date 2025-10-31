@@ -18,7 +18,7 @@ public class MetodePembayaran {
         this.uangDiterima = 0;
         this.kembalian = 0;
     }
-    
+
     public boolean prosesPembayaranTunai(double uang) {
         if (uang < totalBayar) {
             System.out.println("❌ Uang tidak cukup!");

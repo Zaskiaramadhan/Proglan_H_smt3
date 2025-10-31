@@ -13,6 +13,9 @@ public class RestoranNotaPemesanan {
         inisialisasiMenu();
         tampilkanHeader();
 
+
+
+
         System.out.print("Nama Pelanggan: ");
         String nama = sc.nextLine();
 
